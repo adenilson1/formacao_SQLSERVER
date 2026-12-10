@@ -24,3 +24,4 @@
 05) Funções matematicas
 06) Funções de limite
 07) Funções de conversão
+087 Funções de conversão parte 2
